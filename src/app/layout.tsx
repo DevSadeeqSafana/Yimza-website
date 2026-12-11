@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     "Yimza Consult empowers individuals, institutions, and organisations with IT consultancy, training workshops, academic support, and management software across Nigeria.",
   keywords: [
     "IT consultancy Nigeria",
-    "tech training Gusau",
     "academic support",
     "YimzaCare",
     "YimzaEdu",

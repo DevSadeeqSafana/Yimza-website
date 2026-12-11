@@ -1,10 +1,10 @@
-import { MapPin, Layers, Users, Award } from "lucide-react";
+import { Layers, Users, Award, Monitor } from "lucide-react";
 import styles from "./StatsSection.module.css";
 
 const stats = [
-  { icon: Users, value: "500+", label: "Professionals trained", desc: "Across Nigeria programmes" },
+  { icon: Users, value: "500+", label: "Students trained", desc: "Across programmes in Nigeria" },
   { icon: Layers, value: "4", label: "Core service areas", desc: "Training, R&D, academic, IT" },
-  { icon: MapPin, value: "3", label: "Delivery locations", desc: "Gusau · Abuja · Online" },
+  { icon: Monitor, value: "Flexible", label: "Delivery options", desc: "In person, online, or hybrid" },
   { icon: Award, value: "Yimza", label: "Training certificate", desc: "Issued on programme completion" },
 ];
 

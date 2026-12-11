@@ -2,22 +2,22 @@ import styles from "./TestimonialsSection.module.css";
 
 const testimonials = [
   {
-    name: "Adewale Okonkwo",
-    role: "Data Analyst",
-    org: "Lagos",
-    text: "Yimza's data analytics training was practical from day one. The case studies helped me apply skills at work immediately.",
+    name: "Usman Salihu",
+    role: "Final-year student",
+    org: "Nile University of Nigeria",
+    text: "The three-day Final-Year Guidance Webinar helped me understand how to prepare for my final year and approach the work ahead with more confidence.",
   },
   {
-    name: "Dr. Fatima Bello",
-    role: "Academic Researcher",
-    org: "Abuja",
-    text: "From methodology to interpretation, their academic mentors were clear and rigorous. My thesis process became manageable.",
+    name: "Aisha Ahmad",
+    role: "Student",
+    org: "Kebbi State University of Science and Technology, Aliero",
+    text: "The sessions offered useful guidance for navigating final-year academic work. I appreciated having several days to engage with the topics.",
   },
   {
-    name: "Emmanuel Chibuike",
-    role: "IT Manager",
-    org: "Port Harcourt",
-    text: "Their consultancy team helped us prioritise cybersecurity fixes with a realistic roadmap our staff could follow.",
+    name: "Khadija Sani Ali",
+    role: "Student",
+    org: "Philomath University, Maitama, Abuja",
+    text: "The webinar covered practical points I can apply as I prepare for my final year. It was helpful to learn alongside students from across the region.",
   },
 ];
 
@@ -26,14 +26,13 @@ export default function TestimonialsSection() {
     <section className={`section ${styles.testimonials}`}>
       <div className="container">
         <div className={styles.header}>
-          <span className="section-label">What clients say</span>
+          <span className="section-label">What participants say</span>
           <div className="gold-line center" />
           <h2 className="section-title" style={{ textAlign: "center" }}>
             Stories from people we&apos;ve <span>worked with</span>
           </h2>
           <p className={styles.note}>
-            Quotes below use names and roles as provided for the site. Photo verification can be
-            added when client assets are supplied.
+            Reflections from university students who joined our three-day Final-Year Guidance Webinar, with participants mostly from North-Central and North-West Nigeria.
           </p>
         </div>
 
@@ -43,17 +42,11 @@ export default function TestimonialsSection() {
               <p className={styles.text}>&ldquo;{t.text}&rdquo;</p>
               <div className={styles.author}>
                 <div className={styles.avatar} aria-hidden="true">
-                  {t.name
-                    .split(" ")
-                    .map((n) => n[0])
-                    .join("")
-                    .slice(0, 2)}
+                  {t.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}
                 </div>
                 <div>
                   <div className={styles.name}>{t.name}</div>
-                  <div className={styles.role}>
-                    {t.role}, {t.org}
-                  </div>
+                  <div className={styles.role}>{t.role}, {t.org}</div>
                 </div>
               </div>
             </article>

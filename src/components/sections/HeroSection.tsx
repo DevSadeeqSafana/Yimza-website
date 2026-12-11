@@ -15,11 +15,11 @@ export default function HeroSection() {
           <div className={styles.content}>
             <p className={styles.brand}>{siteConfig.brand}</p>
             <h1 className={styles.heading}>
-              Practical IT, training, and software for Nigeria&apos;s next builders
+              Practical IT training, and software for Nigeria&apos;s next builders
             </h1>
             <p className={styles.subtext}>
-              From skills programmes in Gusau and Abuja to consultancy and management systems
-              for schools and hospitals — choose the path that fits you.
+              Build practical digital skills, strengthen your organisation, or improve
+              school and hospital operations with the right technology.
             </p>
 
             <div className={styles.actions}>
@@ -48,7 +48,7 @@ export default function HeroSection() {
               />
             </div>
             <div className={styles.visualCaption}>
-              Hands-on programmes · Gusau, Abuja &amp; Online
+              Hands-on programmes · Abuja &amp; online
             </div>
           </div>
         </div>

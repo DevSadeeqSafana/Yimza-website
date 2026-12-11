@@ -6,27 +6,27 @@ import styles from "./FaqSection.module.css";
 const faqs = [
   {
     q: "What services does Yimza Consult offer?",
-    a: "We provide a comprehensive range of services including IT consultancy, tailored training programs, academic support, and innovative research & development solutions to help individuals, institutions, and organizations succeed in the digital world.",
+    a: "We offer IT consultancy, practical training, academic support, and research and development for individuals and organisations.",
   },
   {
     q: "Who are your services designed for?",
-    a: "Our services are designed for individuals, educational institutions, and businesses looking to enhance their digital capabilities, streamline operations, or gain practical IT skills across all experience levels.",
+    a: "We work with individuals, schools, hospitals, businesses, and public institutions at every experience level.",
   },
   {
     q: "What training programs do you offer?",
-    a: "We offer customized training in software development, data analysis, digital transformation, cybersecurity, AI & emerging technologies, project management, and other IT-related fields—suited for beginners, professionals, and organizations.",
+    a: "Programmes cover software development, data, cybersecurity, AI, cloud computing, project management, and digital skills. We tailor delivery to each group.",
   },
   {
     q: "How do I get started with Yimza Consult?",
-    a: "Simply reach out through our contact page, email, or phone. Our team will guide you through a consultation to understand your needs and recommend the best programs or services that fit your goals.",
+    a: "Contact us by email, phone, or through the contact page. We’ll discuss your needs and recommend a suitable next step.",
   },
   {
-    q: "Can services be customized for our organization?",
-    a: "Absolutely. We tailor our training, consultancy, and research services to meet the unique requirements of each organization, ensuring maximum impact and measurable results for your specific context.",
+    q: "Can you tailor services to our organisation?",
+    a: "Yes. We tailor training, consultancy, and research to your organisation’s goals and requirements.",
   },
   {
     q: "Do you offer remote or online training?",
-    a: "Yes, our training programs are available both in-person and online, providing flexible, high-quality learning experiences that accommodate different schedules and geographic locations.",
+    a: "Yes. Training is available in person, online, or in a hybrid format, depending on the programme.",
   },
 ];
 
@@ -44,7 +44,7 @@ export default function FaqSection() {
               Frequently Asked <span>Questions</span>
             </h2>
             <p className="section-subtitle" style={{ marginTop: 16 }}>
-              Have questions? We&apos;ve compiled answers to the most common things people ask about our services and approach.
+              Quick answers about our services and training.
             </p>
           </div>
 

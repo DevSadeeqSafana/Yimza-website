@@ -7,8 +7,8 @@ export const siteConfig = {
   phone: "+234 701 102 1667",
   phoneRaw: "2347011021667",
   whatsappUrl: "https://wa.me/2347011021667",
-  locations: ["Gusau", "Abuja", "Online"] as const,
-  addressLine: "Gusau & Abuja, Nigeria",
+  locations: ["Abuja", "Online"] as const,
+  addressLine: "Abuja, Nigeria",
   hours: "Mon – Fri, 9AM – 6PM WAT",
   socials: {
     facebook: "https://web.facebook.com/profile.php?id=61579317059845",

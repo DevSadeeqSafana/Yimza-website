@@ -279,7 +279,7 @@ export default function ServicesPage() {
             </div>
             <div className={styles.statsGrid}>
               {[
-                { v: "500+", l: "Professionals trained" },
+                { v: "500+", l: "Students trained" },
                 { v: "4", l: "Core service areas" },
                 { v: "1bd", l: "Typical reply window" },
               ].map(({ v, l }) => (

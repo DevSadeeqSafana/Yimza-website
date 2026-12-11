@@ -11,7 +11,7 @@ const services = [
     id: "taw",
     tag: "01",
     title: "Training & Workshops",
-    desc: "Highly interactive training programs blending theory with real-world applications. Learners gain practical, job-ready skills tailored for individuals, teams, and institutions.",
+    desc: "Practical, job-focused training for individuals, teams, and institutions.",
     highlights: [
       "Digital Literacy & Transformation",
       "Data Analytics & Business Intelligence",
@@ -24,7 +24,7 @@ const services = [
     id: "rad",
     tag: "02",
     title: "Research & Development",
-    desc: "We partner with academic institutions, government agencies, and private organizations to deliver research-driven, technology-powered solutions that address real challenges.",
+    desc: "Research and prototypes that help institutions and businesses solve real problems.",
     highlights: [
       "AI-powered solution deployment",
       "Data-driven decision support systems",
@@ -37,7 +37,7 @@ const services = [
     id: "as",
     tag: "03",
     title: "Academic Support",
-    desc: "Expert mentorship and guidance for scholars, educators, and institutions pursuing academic excellence. We support every stage of the research journey.",
+    desc: "Ethical guidance for scholars, educators, and institutions at every research stage.",
     highlights: [
       "Supervision & mentorship at all levels",
       "Data analysis & results interpretation",
@@ -50,7 +50,7 @@ const services = [
     id: "gitc",
     tag: "04",
     title: "General IT Consultancy",
-    desc: "Tailored strategies helping organizations navigate fast-changing technology landscapes. We optimize infrastructure, strengthen security, and drive digital transformation.",
+    desc: "Practical advice to improve infrastructure, security, and digital operations.",
     highlights: [
       "IT Infrastructure Planning",
       "Cloud Migration & Deployment",

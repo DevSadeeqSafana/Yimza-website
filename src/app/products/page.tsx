@@ -13,25 +13,25 @@ const yimzaCareModules = [
   {
     icon: FileText,
     title: "Electronic Medical Records (EMR)",
-    desc: "A highly secure database that tracks complete patient journeys. Store clinical histories, laboratory results, past prescriptions, and diagnostic notes in compliance with medical data privacy standard practices.",
+    desc: "Keep patient histories, test results, prescriptions, and clinical notes together in a secure record.",
     features: ["Clinical templates for doctors", "ICD-10 diagnostic coding support", "Vitals history charts", "Lab and imaging order logging"]
   },
   {
     icon: Calendar,
     title: "Smart Appointment & Queue Engine",
-    desc: "Optimize doctor schedules and reduce patient wait times. Patients can book slots online, which dynamically populate the department waitlist. The system automatically alerts patients via SMS/email.",
+    desc: "Manage clinician schedules, online bookings, queues, and appointment reminders in one place.",
     features: ["Physician slot configurator", "Walk-in & online reservation merge", "Real-time queue dashboards", "Automated appointment reminders"]
   },
   {
     icon: ShoppingCart,
     title: "Pharmacy & Inventory Suite",
-    desc: "Avoid critical stock-outs with live pharmacy inventory management. Monitor drug batches, track purchase invoice records, and configure auto-reorder thresholds for critical medications.",
+    desc: "Track medicine batches, expiry dates, purchases, and stock levels, with reorder alerts for key items.",
     features: ["Batch expiration date alerts", "Prescription fulfillment checks", "Supplier purchase order logs", "Multi-store pharmacy tracking"]
   },
   {
     icon: Activity,
     title: "Ward & Bed Allocation Manager",
-    desc: "Provide clinical staff with a visual dashboard of ward occupancy. Seamlessly track patient admission timelines, record daily doctor visits, and automate billing calculations based on ward types.",
+    desc: "View ward occupancy, follow admissions and transfers, record visits, and manage ward billing.",
     features: ["Visual bed status panels", "Ward nurse duty logs", "Ward transfer history records", "Discharge clearance workflows"]
   }
 ];
@@ -40,25 +40,25 @@ const yimzaEduModules = [
   {
     icon: UserCheck,
     title: "Unified Student Information Registry",
-    desc: "A secure repository storing student files from initial application to graduation. Generate digital transcripts, track student disciplinary notes, and maintain full family-student mapping.",
+    desc: "Manage student records from application through graduation, including transcripts and family contacts.",
     features: ["Digital application pipeline", "Biodata & medical record storage", "Alumni tracking database", "Automatic student ID generator"]
   },
   {
     icon: BookOpen,
     title: "Academic Gradebooks & Exams",
-    desc: "Simplify terminal reporting for teachers. Define customized grading rubrics, record continuous assessment scores, calculate GPAs, and export premium PDF report sheets with a single click.",
+    desc: "Set grading scales, record assessment scores, calculate results, and export report sheets.",
     features: ["Custom grading scale builder", "Mass grade entry interfaces", "Subject performance analytics", "Parent/Student grade release control"]
   },
   {
     icon: CreditCard,
     title: "Fee Collections & Billing Auditor",
-    desc: "Automate tuition collection and reduce administrative overhead. Send automated fee invoices to parent emails, accept payments via credit cards or mobile banking, and generate daily reconciliation logs.",
+    desc: "Send fee invoices, record payments, and reconcile collections with less manual work.",
     features: ["Installment payment plans", "Automated late fee alerts", "Bank statement reconcilers", "Auditable revenue dashboards"]
   },
   {
     icon: Smartphone,
     title: "Parent & Teacher Portal Apps",
-    desc: "Bridge the communication gap. Parents can track attendance, download newsletters, view invoices, and message teachers directly through secure, cross-device portals.",
+    desc: "Give families and teachers a secure portal for attendance, notices, invoices, and messages.",
     features: ["Attendance tracking alerts", "Assignment submission panels", "School calendar updates", "In-app direct messaging logs"]
   }
 ];

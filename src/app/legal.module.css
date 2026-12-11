@@ -38,6 +38,8 @@
   color: var(--ink-secondary);
   line-height: 1.8;
   margin-bottom: 12px;
+  text-align: justify;
+  text-justify: inter-word;
 }
 
 .prose ul {

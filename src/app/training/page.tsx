@@ -357,8 +357,8 @@ export default function TrainingPage() {
                 cost before you pay.
               </p>
               <p className={styles.description}>
-                Programmes for students, professionals, educators, and teams. Delivered in Gusau,
-                Abuja, and online.
+                Practical programmes for students, professionals, educators, and teams. Choose
+                in-person, online, or hybrid delivery.
               </p>
 
               <div className={styles.highlightsList}>

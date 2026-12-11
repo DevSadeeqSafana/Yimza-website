@@ -19,11 +19,11 @@ export const metadata: Metadata = {
   },
 };
 
-const teamPlaceholders = [
-  { name: "Leadership", role: "Managing Director", location: "Abuja" },
-  { name: "Training Lead", role: "Programmes", location: "Gusau" },
-  { name: "Product Lead", role: "YimzaCare / YimzaEdu", location: "Remote" },
-  { name: "Academic Lead", role: "Research Support", location: "Abuja" },
+const teamMembers = [
+  { name: "Dr Asma'u Usman", role: "Chief Executive Officer" },
+  { name: "Mr Abdulmalik Muh'd", role: "Chief Technology Officer" },
+  { name: "Mr Sadeeq S", role: "Senior Manager" },
+  { name: "Mr Alameen Nahuce", role: "Director of Operations" },
 ];
 
 const values = [
@@ -54,9 +54,8 @@ export default function AboutPage() {
               Bridging Knowledge &amp;<br /><span className="gold-text">Technology in Africa</span>
             </h1>
             <p className={styles.heroSubtext}>
-              We are a dynamic IT consultancy firm committed to transforming how individuals,
-              institutions, and organizations engage with technology — empowering growth through
-              training, research, and expert digital solutions.
+              We help individuals and organisations build digital skills, solve technology
+              challenges, and improve the way they work.
             </p>
             <Link href="/contact" className="btn btn-primary" style={{ marginTop: 8 }}>
               Work With Us <ArrowRight size={16} />
@@ -90,16 +89,11 @@ export default function AboutPage() {
                 Transforming Ideas Into <span>Impactful Solutions</span>
               </h2>
               <p style={{ color: "var(--text-secondary)", lineHeight: 1.9, fontSize: "1rem", marginTop: 16 }}>
-                Yimza Consult is a dynamic firm dedicated to equipping individuals,
-                institutions, and organisations with the tools to thrive in today&apos;s digital world.
-                Through tailored training, innovative research, academic support, and expert IT
-                consultancy, we transform ideas into impactful solutions that drive personal,
-                educational, and business success.
+                Yimza Consult helps individuals and organisations make practical use of technology
+                through training, research, academic support, and IT consultancy.
               </p>
               <p style={{ color: "var(--text-muted)", lineHeight: 1.9, fontSize: "0.95rem", marginTop: 12 }}>
-                With a passion for driving transformation, our services span across training
-                workshops, research and development, academic support, and general IT consultancy —
-                always with a focus on practical results and long-term value.
+                Our work focuses on clear outcomes, useful solutions, and lasting value.
               </p>
               <div className={styles.checkList}>
                 {["Practical, results-oriented approach", "Customized solutions for every client", "Continuous learning & support culture", "Africa-focused with global standards"].map((item) => (
@@ -176,7 +170,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Team placeholders */}
+      {/* Team */}
       <section className="section" style={{ background: "var(--navy)" }}>
         <div className="container">
           <div className={styles.teamHeader}>
@@ -186,11 +180,11 @@ export default function AboutPage() {
               Meet the <span>team</span>
             </h2>
             <p className={styles.teamNote}>
-              Photo slots ready for real headshots. Replace names and roles when assets arrive.
+              Meet the people leading our work.
             </p>
           </div>
           <div className={styles.teamGrid}>
-            {teamPlaceholders.map((member) => (
+            {teamMembers.map((member) => (
               <div key={member.role} className={styles.teamCard}>
                 <div className={styles.teamPhoto} aria-hidden="true">
                   {member.name
@@ -202,7 +196,6 @@ export default function AboutPage() {
                 <div>
                   <div className={styles.teamName}>{member.name}</div>
                   <div className={styles.teamRole}>{member.role}</div>
-                  <div className={styles.teamLoc}>{member.location}</div>
                 </div>
               </div>
             ))}

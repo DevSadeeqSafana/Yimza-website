@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Professional Training",
   description:
-    "Register for Yimza Consult training in software, AI, data, cybersecurity, and more. Gusau, Abuja, and online. Fees confirmed after a short intro call.",
+    "Register for Yimza Consult training in software, AI, data, cybersecurity, and more. Available in person and online. Fees are confirmed after an introductory call.",
   openGraph: {
     title: `Professional Training | ${siteConfig.brand}`,
     description:
